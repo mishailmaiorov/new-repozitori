@@ -1,13 +1,13 @@
 # Вариант 9: решения задач
 ## №1
 
-![alt text](./img/5.png)
+![alt text](./img1Dz/5.png)
 
 <p><b>Ответ:</b> 1</p>
 
 ## №2
 
-![alt text](./img/1.png)
+![alt text](./img1Dz/1.png)
 
 A = логарифм некоторого положительного числа будет положительным
 
@@ -18,24 +18,24 @@ C = основание логарифма и логарифмируемое чи
 A (и) B (или) C
 ## №3
 
-![alt text](./img/2.png)
+![alt text](./img1Dz/2.png)
 
 ![таблица](./xlsx/Задание%203%20ArchPC.xlsx)
 
-![alt text](./img/3.png)
+![alt text](./img1Dz/3.png)
 
 <a href="https://falstad.com/circuit/">сайт</a>
 
-![alt text](./img/4.png)
+![alt text](./img1Dz/4.png)
 
 ## №4
 
-![alt text](./img/8.png)
+![alt text](./img1Dz/8.png)
 
 
 ## №5
 
-![alt text](./img/9.png)
+![alt text](./img1Dz/9.png)
 
 
 
