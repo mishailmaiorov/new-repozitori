@@ -20,7 +20,7 @@ A (и) B (или) C
 
 ![alt text](./img/2.png)
 
-![таблица](./Задание%203%20ArchPC.xlsx)
+![таблица](./xlsx/Задание%203%20ArchPC.xlsx)
 
 ![alt text](./img/3.png)
 
