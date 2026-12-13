@@ -7,3 +7,8 @@
 
 ## №2
 
+![alt text](./xlsx/2-Задание2%20ArchPC.xlsx)
+
+![alt text](./img2Dz/2.png)
+
+## №3
