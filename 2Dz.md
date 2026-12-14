@@ -7,8 +7,12 @@
 
 ## №2
 
-![alt text](./xlsx/2-Задание2%20ArchPC.xlsx)
+![Таблица](./xlsx/2-Задание2%20ArchPC.xlsx)
 
 ![alt text](./img2Dz/2.png)
 
 ## №3
+
+![Таблица](./xlsx/2-Задание3%20ArchPC.xlsx)
+
+![alt text](./img2Dz/3.png)
